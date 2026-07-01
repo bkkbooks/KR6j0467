@@ -1,0 +1,81 @@
+canonical_identifier: bkk:krp/KR6j0467/v1
+canonical_location: https://kanripo.org/bkk/KR6j0467/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 阿吒薄俱元帥大將上佛陀羅尼經修行儀軌
+  identifiers:
+    alt_id:
+    - T21n1239
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T21/T21n1239.xml
+    old_id: T21n1239
+  edition:
+    short: bkk
+editions:
+- short: 原
+  label: 原
+  source_xml_id: wit1
+- short: 甲
+  label: 甲
+  source_xml_id: wit2
+- short: 乙
+  label: 乙
+  source_xml_id: wit3
+- short: 大
+  label: 大
+  source_xml_id: wit.orig
+- short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6j0467_000.yaml, hash: 'sha256:06911065c1c073af38968b483479749bbf192be40d9ee1e4488f592ab8ae4652'}
+  - {seq: 1, filename: KR6j0467_001.yaml, hash: 'sha256:35ec353410d4cc86434cb1dd8f1f40b89f4377cd8c6c9ec4d3df874ff2f894cf'}
+  - {seq: 2, filename: KR6j0467_002.yaml, hash: 'sha256:ffaf9a90a88cffa5c023a88b3b26db94f2f2d2e68363074817a4e1fbe8d315c1'}
+  - {seq: 3, filename: KR6j0467_003.yaml, hash: 'sha256:602182c12831ef9da70778114bb0522128c4e2a3e2c7babfc3df904a73671202'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6j0467_001.markers.yaml, hash: 'sha256:c4fa38ce98da70fc1ec9048b6f1673bd7d5411fe529e233eac410c484da5947e'}
+  - {seq: 2, role: markers, filename: assets/KR6j0467_002.markers.yaml, hash: 'sha256:bace45db5958d85faea06c22b6852eaf569553b5cc9886206c8d697fdf01a273'}
+  - {seq: 3, role: markers, filename: assets/KR6j0467_003.markers.yaml, hash: 'sha256:bfb02320283d2fbd00df6b109c2a51a04f89886f8464d62c32f711f3c8514e3c'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6j0467_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 7113
+  label: '阿吒薄俱元帥大將上佛陀羅尼
+
+    經修行儀軌卷上'
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6j0467_T_002-juan-start
+    span:
+    - body
+    - 0
+    - 6841
+  label: '阿吒薄俱元帥大將上佛陀羅尼
+
+    經修行法儀軌卷中'
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6j0467_T_003-juan-start
+    span:
+    - body
+    - 0
+    - 2935
+  label: '阿吒薄俱元帥大將上佛陀羅尼
+
+    經修行儀軌卷下'
+  type: juan
+  level: 1
+hash: sha256:53d8b86ddbcd04e2f7cba51c00aa4dc417b45f933c5cd6702bf9a334a9b4868d
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
