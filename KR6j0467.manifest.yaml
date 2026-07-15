@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6j0467/v1
 canonical_location: https://kanripo.org/bkk/KR6j0467/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 阿吒薄俱元帥大將上佛陀羅尼經修行儀軌
   identifiers:
@@ -31,14 +31,14 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6j0467_000.yaml, hash: 'sha256:06911065c1c073af38968b483479749bbf192be40d9ee1e4488f592ab8ae4652'}
-  - {seq: 1, filename: KR6j0467_001.yaml, hash: 'sha256:6218bd0ef45cd4331fbc33c7864001abc19d89ec37bac6aa9c3708983ba142ff'}
-  - {seq: 2, filename: KR6j0467_002.yaml, hash: 'sha256:031475a798b4eb634fe05c50276cb04c24c543555e304e58e7e29762876f6978'}
-  - {seq: 3, filename: KR6j0467_003.yaml, hash: 'sha256:9f57c4304e189c3a51ac9ad8791971c9929b457600162b0c220dae05cd435600'}
+  - {seq: 1, filename: KR6j0467_001.yaml, hash: 'sha256:c4c72a7c8d8842a2e565dc58d2b0c2df2a098689a01b2ed2866cda1af96b771c'}
+  - {seq: 2, filename: KR6j0467_002.yaml, hash: 'sha256:9f2e7c88bd1615eb9f20ca5ccb34534148eae4445970b9be47a31f9562ff4722'}
+  - {seq: 3, filename: KR6j0467_003.yaml, hash: 'sha256:3d73684f43cd66a2588a35b9ada921012b5fd063d33ac65cd2f545348d8bd071'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6j0467_000.markers.yaml, hash: 'sha256:95880a4a9433e2f3e675da9bc465f7c8753f6b87d7c2b1a77cfb43974d111b38'}
-  - {seq: 1, role: markers, filename: assets/KR6j0467_001.markers.yaml, hash: 'sha256:9aa985de7dc239b9ce57fe28477fd60402a506fbea44b39150e0bda14189c1f4'}
-  - {seq: 2, role: markers, filename: assets/KR6j0467_002.markers.yaml, hash: 'sha256:a410057682b629d574c153769af62f91698eb154d334a1b29900aba80e0fcab3'}
-  - {seq: 3, role: markers, filename: assets/KR6j0467_003.markers.yaml, hash: 'sha256:0cde90b726dfa7c55d83958e853d8bb83e4236074e06260fdefece643ea425e3'}
+  - {seq: 1, role: markers, filename: assets/KR6j0467_001.markers.yaml, hash: 'sha256:192c2bb44b55c93c2c361bd2c1d1aa7fe8b627001750e7203b743235541e1a6f'}
+  - {seq: 2, role: markers, filename: assets/KR6j0467_002.markers.yaml, hash: 'sha256:26d4e1ba1d17e5e1d24815923ce3dda476cdf7b8e30a7f741937bc511d516672'}
+  - {seq: 3, role: markers, filename: assets/KR6j0467_003.markers.yaml, hash: 'sha256:7aed1ece01379eb0aad09e93557ac21535ede7d392ee84f75c9a7d56dbbcd755'}
 table_of_contents:
 - ref:
     seq: 1
@@ -76,4 +76,7 @@ table_of_contents:
     經修行儀軌卷下'
   type: juan
   level: 1
-hash: sha256:f770c0a2d45713a2b26d81a7dd5bc09acc2bf102d807227bd6b489a4ae6377b0
+hash: sha256:6aa0e3e1d5c78d7f9953f8758fd088fa87f6c45340f120c21e3e194a1df8175a
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
